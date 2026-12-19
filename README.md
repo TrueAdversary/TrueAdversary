@@ -72,7 +72,7 @@ And a word about past friends - if I was the one ending the friendship, it means
 
 ***
 
--- `***Thin Ice*** : Dream game larpers/posers, ppl with huge circle of friends (in case, if you want to be friends), Brightsky.
+-- `***Thin Ice*** : Dream game posers, ppl with huge circle of friends (in case, if you want to be friends), Brightsky.
 
 </details>
 
@@ -90,7 +90,10 @@ Important to mention, that I'm also prone to joke about freaky stuff or somethin
 
 But usually I ask for permission, if I can joke about something, before telling it. Or straight up refusing to even mention that. I only do that w/o permission if I feel comfortable around a person and know them long enough, to be sure if they're okay with it.
 
+I'm also trying to be a better person. If I say smth weird or problematic, please let me know. I might be really unsure about some thematics so I need to know other people's opinions and their arguments to their opinions before getting fully sure whether I'm good with certain thing or not. I still have my own opinion on some of the stuff, 
+
 **Also important note to people, who want to be friends.** Please, $\color{#e80c3f}{\text{I MEAN IT.}}$ If you say something like "I love you", "You're special to me" and etc. be sure to prove that, by spending a lot of time with me or treat me like you actually mean that I'm special to you. That lie happened to me TWICE, and I refuse to deal with fake people, who don't actually mean their words. Thank you.
+<small><sub>^Im getting a bit better after certain person i met in july :)</sub></small>
 
 </details>
 
@@ -139,7 +142,7 @@ I like to follow ppl's github, if I consider them cool or interesting г:<
 
 <img width="20" height="20" alt="starr" src="https://github.com/user-attachments/assets/57b295c1-3ced-40f9-a2ee-530f801a81a9" /> I also associate myself with $\color{#42d472}{\text{1x1x1x1}}$. Not that I kin them, tho I can relate to him due to having troubles with understanding some social norms or morals and not liking to talk to people at all, maybe being slightly aggressive. Might be a reason why I act like some cartoon villain wannabe or comically rude.
 
-.im still not sure, if im fictkin or not (maybe fictflicker or otherlink), as im not sure if it was involnutary or i chose it myself. So be free to teach me abt some terms that might fit me more.!
+$\color{#05b53a}{\text{Proud 1x fictkin!!!}}$ Though, I get easily jealous or annoyed at other 1x fictkins so pls be careful. I also dont really wish people to be friends with me merely bc we're twinkins or they're a 1x yume. 
 
 <img width="170" height="20" alt="1xblink2" src="https://github.com/user-attachments/assets/181a8030-0879-465e-8c9f-0132efd112f4" />
 
