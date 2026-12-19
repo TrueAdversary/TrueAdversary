@@ -93,6 +93,7 @@ But usually I ask for permission, if I can joke about something, before telling 
 I'm also trying to be a better person. If I say smth weird or problematic, please let me know. I might be really unsure about some thematics so I need to know other people's opinions and their arguments to their opinions before getting fully sure whether I'm good with certain thing or not. I still have my own opinion on some of the stuff, 
 
 **Also important note to people, who want to be friends.** Please, $\color{#e80c3f}{\text{I MEAN IT.}}$ If you say something like "I love you", "You're special to me" and etc. be sure to prove that, by spending a lot of time with me or treat me like you actually mean that I'm special to you. That lie happened to me TWICE, and I refuse to deal with fake people, who don't actually mean their words. Thank you.
+
 <small><sub>^Im getting a bit better after certain person i met in july :)</sub></small>
 
 </details>
