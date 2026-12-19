@@ -107,7 +107,7 @@ I'm also trying to be a better person. If I say smth weird or problematic, pleas
 
 <div align="center">
 
-### Fun stuff
+### Fun and other stuff
 
 </div>
 
