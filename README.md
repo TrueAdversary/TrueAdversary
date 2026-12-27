@@ -24,7 +24,7 @@
 
 <div align="center">
 
-; <img width="20" height="20" alt="radiation" src="https://github.com/user-attachments/assets/3f7407cd-9324-4302-97f9-a927cb5be444" /> - Hio, I go by $\color{#42d472}{\text{Fizer}}$, $\color{#42d472}{\text{Haxley}}$, or even $\color{#42d472}{\text{1x}}$. Depends on what you prefer to call me!
+; <img width="20" height="20" alt="radiation" src="https://github.com/user-attachments/assets/3f7407cd-9324-4302-97f9-a927cb5be444" /> - Hio, I go by $\color{#42d472}{\text{Fizer}}$, $\color{#42d472}{\text{Haxley}}$, or $\color{#42d472}{\text{1x}}$. Depends on what you prefer to call me!
 
 ! $\color{#42d472}{\text{14}}$. 
 ; B-day - $\color{#42d472}{\text{7th February.}}$
