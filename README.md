@@ -39,7 +39,7 @@ I also go by $\color{#42d472}{\text{He/they/it}}$ and identify myself as $\color
 
 <summary>$\color{#42d472}{\textsf{Nominations}}$</summary>
 
-@SPECTERS-PUPPETS
+[@SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS)
 </details>
 
 </div>
