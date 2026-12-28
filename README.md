@@ -35,6 +35,12 @@ I also go by $\color{#42d472}{\text{He/they/it}}$ and identify myself as $\color
 
 <img width="20" height="20" alt="green2" src="https://github.com/user-attachments/assets/850bc11d-bc30-424d-949e-d66df659d770" /> $\color{#05a650}{\text{Sleeping = afk/offtab. Friends, moots, 1xshed fans or Shedletsky cosp can c+h freely, unless DNI.}}$ <img width="20" height="20" alt="green2" src="https://github.com/user-attachments/assets/850bc11d-bc30-424d-949e-d66df659d770" />
 
+<details>
+
+<summary>$\color{#42d472}{\textsf{Nominations}}$</summary>
+
+@SPECTERS-PUPPETS
+</details>
 
 </div>
 
