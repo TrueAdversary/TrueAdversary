@@ -39,7 +39,9 @@ I also go by $\color{#42d472}{\text{He/they/it}}$ and identify myself as $\color
 
 <summary>$\color{#42d472}{\textsf{Nominations}}$</summary>
 
-[@SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS)
+[@SPECTERS-PUPPETS](https://github.com/SPECTERS-PUPPETS) $\color{#07e33a}{\textbf{as 1x1x1x1 fictionkin!}}$ ; 
+
+[@the-nominator](https://github.com/the-nominator) $\color{#07e33a}{\textbf{as ponytown's 1x1x1x1!}}$ ;
 </details>
 
 </div>
